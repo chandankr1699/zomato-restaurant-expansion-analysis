@@ -1,4 +1,4 @@
-Zomato Restaurant Expansion Analysis
+# Zomato Restaurant Expansion Analysis
 
 Where should Zomato open next? This project analyzes 9,551 restaurant listings across 15 countries and 141 cities to find under-served markets and recommend an expansion strategy.
 
